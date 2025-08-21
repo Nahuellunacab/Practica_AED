@@ -1,0 +1,10 @@
+La plataforma de streaming de música Bits & Beats publica un ranking con el top 200 de las canciones más populares. Este ranking es publicado mediante un archivo de extensión csv, cuyo contenido es: Posición En el ranking, Artista, Tema
+
+Se nos pide un programa, comandado por menú de opciones, que permita:
+
+1) Importar la lista a un vector de registros
+2) Mostrar el listado completo
+3) Buscar en el vector una canción por nombre e indicar el puesto que ocupa (si se la encuentra)
+4) Permitirle al usuario cargar un rango numérico de puestos (desde el 10 al 20, por ejemplo) y generar un nuevo archivo csv cuyo contenido son todas las canciones que se encuentren en ese rango de puestos.
+
+
